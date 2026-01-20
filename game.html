@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Game - PinkStep Algo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#FADADD,#FFE6EE);
+  margin:0;color:#5A3E36
+}
+nav{
+  display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px
+}
+nav button{
+  background:#F4A7B9;border:none;padding:12px 18px;border-radius:999px;
+  cursor:pointer;font-weight:500;box-shadow:0 6px 14px rgba(0,0,0,.08);
+}
+nav button:hover{background:#f08aa6}
+
+/* HERO */
+.hero{
+  max-width:900px;margin:20px auto 10px;padding:36px;
+  border-radius:30px;
+  background:linear-gradient(135deg,#fff1f5,#ffe3ea);
+  box-shadow:0 18px 40px rgba(0,0,0,.08);
+  text-align:center;
+}
+.title-wow{
+  font-size:54px;font-weight:700;
+  background:linear-gradient(90deg,#f08aa6,#ffb6c1,#ffd1dc,#f08aa6);
+  background-size:300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:shine 3s linear infinite;
+}
+@keyframes shine{0%{background-position:0%}100%{background-position:300%}}
+
+/* CONTENT */
+.container{max-width:900px;margin:auto;padding:20px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.card{
+  background:white;border-radius:20px;padding:24px;text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-10px) scale(1.05);
+  box-shadow:0 16px 30px rgba(244,167,185,.5);
+}
+.card img{width:140px}
+.card .btn{
+  display:inline-block;margin:8px 6px 0;
+  background:#f4a7b9;color:white;
+  padding:10px 18px;border-radius:999px;
+  text-decoration:none;font-weight:600;
+}
+.card .btn.secondary{
+  background:white;
+  color:#f08aa6;
+  border:2px solid #f08aa6;
+}
+
+/* FOOTER */
+.footer{
+  margin-top:40px;text-align:center;padding:18px 10px;font-size:14px;
+  color:#7a4a5a;background:linear-gradient(135deg,#FFE6EE,#FADADD);
+  border-top-left-radius:24px;border-top-right-radius:24px;
+}
+.footer span{font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1 class="title-wow">PinkStep Algo</h1>
+  <p>Susun algoritma dan belajar sambil bermain ??</p>
+</header>
+
+<nav>
+  <a href="index.html"><button>Home</button></a>
+  <a href="nota.html"><button>Nota</button></a>
+  <a href="tutorial.html"><button>Tutorial</button></a>
+  <a href="kuiz.html"><button>Kuiz</button></a>
+  <button>Permainan</button>
+</nav>
+
+<div class="container">
+  <div class="grid">
+
+    <div class="card" style="grid-column:1/-1;">
+      <img src="game1.png">
+      <h3>Susun Algoritma</h3>
+      <p style="font-size:14px;color:#7a4a5a;line-height:1.6;">
+        Susun langkah mengikut turutan yang betul dan belajar algoritma dengan cara menyeronokkan.
+        Permainan ini membantu murid memahami konsep algoritma melalui aktiviti interaktif.
+      </p>
+
+      <!-- Tukar LINK_GENIALLY kepada link sebenar -->
+      <a href="https://view.genially.com/696ced56af35c890c50d3bbc/interactive-content-escape-from-pixel-castle" target="_blank" class="btn">Main Sekarang</a>
+      <a href="https://view.genially.com/696ced56af35c890c50d3bbc/interactive-content-escape-from-pixel-castle" target="_blank" class="btn secondary">Cuba Lagi</a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">Disediakan oleh <span>@cikgu alyaizzati</span></footer>
+</body>
+</html>

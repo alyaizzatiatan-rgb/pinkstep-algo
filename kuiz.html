@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Kuiz - PinkStep Algo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#FADADD,#FFE6EE);
+  margin:0;color:#5A3E36
+}
+nav{
+  display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px
+}
+nav button{
+  background:#F4A7B9;border:none;padding:12px 18px;border-radius:999px;
+  cursor:pointer;font-weight:500;
+}
+nav button:hover{background:#f08aa6}
+
+/* HERO */
+.hero{
+  max-width:900px;margin:20px auto 10px;padding:30px;
+  border-radius:30px;background:#ffe3ea;text-align:center;
+}
+.title-wow{
+  font-size:48px;font-weight:700;
+  background:linear-gradient(90deg,#f08aa6,#ffb6c1,#ffd1dc,#f08aa6);
+  background-size:300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:shine 3s linear infinite;
+}
+@keyframes shine{0%{background-position:0%}100%{background-position:300%}}
+
+.container{max-width:900px;margin:auto;padding:20px}
+.quiz-box{
+  background:white;padding:16px;border-radius:16px;
+  box-shadow:0 6px 16px rgba(0,0,0,.1);
+  margin-bottom:16px;
+}
+.quiz-box button{
+  display:block;width:100%;margin:6px 0;padding:10px;
+  border:none;border-radius:10px;background:#f4a7b9;cursor:pointer;
+}
+.quiz-box button.correct{background:#7cd992;color:white}
+.quiz-box button.wrong{background:#f06b6b;color:white}
+
+/* FOOTER */
+.footer{
+  margin-top:40px;text-align:center;padding:18px;
+  background:#fadadd;color:#7a4a5a;
+}
+
+/* POPUP */
+.popup-bg{
+  position:fixed;inset:0;background:rgba(0,0,0,.4);
+  display:none;justify-content:center;align-items:center;z-index:999;
+}
+.popup{
+  background:linear-gradient(135deg,#ffd1dc,#f4a7b9);
+  padding:24px;border-radius:24px;text-align:center;
+  animation:pop .5s ease;
+  box-shadow:0 20px 40px rgba(244,167,185,.6);
+}
+@keyframes pop{
+  0%{transform:scale(.6);opacity:0}
+  100%{transform:scale(1);opacity:1}
+}
+.popup button{
+  background:#f08aa6;border:none;color:white;
+  padding:10px 18px;border-radius:999px;cursor:pointer;
+}
+.reset-btn{
+  margin-top:12px;
+  background:white;
+  color:#f08aa6;
+  border:2px solid #f08aa6;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1 class="title-wow">PinkStep Algo</h1>
+  <p>Kuiz Algoritma Tingkatan 1</p>
+</header>
+
+<nav>
+  <a href="index.html"><button>Home</button></a>
+  <a href="nota.html"><button>Nota</button></a>
+  <a href="tutorial.html"><button>Tutorial</button></a>
+  <button>Kuiz</button>
+  <a href="game.html"><button>Permainan</button></a>
+</nav>
+
+<div class="container">
+
+<div class="quiz-box">
+<p>1. Struktur pilihan digunakan untuk…</p>
+<button onclick="check(this,1)">Mengulang langkah</button>
+<button onclick="check(this,1)">Membuat keputusan</button>
+<button onclick="check(this,1)">Menghias algoritma</button>
+<button onclick="check(this,1)">Mengira nombor</button>
+</div>
+
+<div class="quiz-box">
+<p>2. Contoh struktur pilihan ialah…</p>
+<button onclick="check(this,1)">Ulang 5 kali</button>
+<button onclick="check(this,1)">Jika hujan, bawa payung</button>
+<button onclick="check(this,1)">Tulis 1 hingga 10</button>
+<button onclick="check(this,1)">Kira jumlah nombor</button>
+</div>
+
+<div class="quiz-box">
+<p>3. Dalam pseudokod, perkataan sesuai untuk pilihan ialah…</p>
+<button onclick="check(this,1)">Ulang</button>
+<button onclick="check(this,1)">Jika</button>
+<button onclick="check(this,1)">Papar</button>
+<button onclick="check(this,1)">Tamat</button>
+</div>
+
+<div class="quiz-box">
+<p>4. Struktur ulangan digunakan untuk…</p>
+<button onclick="check(this,1)">Membuat pilihan</button>
+<button onclick="check(this,1)">Mengulang langkah</button>
+<button onclick="check(this,1)">Menghentikan program</button>
+<button onclick="check(this,1)">Menghias carta alir</button>
+</div>
+
+<div class="quiz-box">
+<p>5. Contoh ulangan ialah…</p>
+<button onclick="check(this,1)">Jika hujan, masuk rumah</button>
+<button onclick="check(this,1)">Ulang 5 kali, tulis nama</button>
+<button onclick="check(this,1)">Pilih nombor terbesar</button>
+<button onclick="check(this,1)">Papar mesej sekali</button>
+</div>
+
+<div class="quiz-box">
+<p>6. Tujuan utama ulangan ialah…</p>
+<button onclick="check(this,1)">Menjadikan algoritma panjang</button>
+<button onclick="check(this,1)">Menjimatkan penulisan langkah</button>
+<button onclick="check(this,1)">Mengelirukan pengguna</button>
+<button onclick="check(this,1)">Menghias program</button>
+</div>
+
+<div class="quiz-box">
+<p>7. Ralat dalam algoritma bermaksud…</p>
+<button onclick="check(this,1)">Hiasan tambahan</button>
+<button onclick="check(this,1)">Kesalahan dalam langkah</button>
+<button onclick="check(this,1)">Hasil yang betul</button>
+<button onclick="check(this,1)">Nama pemboleh ubah</button>
+</div>
+
+<div class="quiz-box">
+<p>8. Mengapa ralat perlu dibaiki?</p>
+<button onclick="check(this,1)">Supaya algoritma cantik</button>
+<button onclick="check(this,1)">Supaya algoritma berfungsi betul</button>
+<button onclick="check(this,1)">Supaya panjang</button>
+<button onclick="check(this,1)">Supaya unik</button>
+</div>
+
+<div class="quiz-box">
+<p>9. Gabungan pilihan dan ulangan bermaksud…</p>
+<button onclick="check(this,2)">Hanya ulangan</button>
+<button onclick="check(this,2)">Hanya pilihan</button>
+<button onclick="check(this,2)">Pilihan di dalam ulangan atau sebaliknya</button>
+<button onclick="check(this,2)">Turutan sahaja</button>
+</div>
+
+<div class="quiz-box">
+<p>10. Algoritma yang baik mestilah…</p>
+<button onclick="check(this,2)">Rawak</button>
+<button onclick="check(this,2)">Panjang</button>
+<button onclick="check(this,2)">Jelas dan teratur</button>
+<button onclick="check(this,2)">Berwarna</button>
+</div>
+
+</div>
+
+<div id="popup" class="popup-bg">
+  <div class="popup">
+    <h3>PinkStep Algo 💗</h3>
+    <p id="markah"></p>
+    <button onclick="tutup()">Tutup</button><br>
+    <button class="reset-btn" onclick="location.reload()">Cuba Lagi</button>
+  </div>
+</div>
+
+<script>
+let score=0, answered=0, total=10;
+
+function check(btn, correctIndex){
+  let parent=btn.parentElement;
+  let buttons=parent.querySelectorAll("button");
+  let index=[...buttons].indexOf(btn);
+
+  buttons.forEach((b,i)=>{
+    b.disabled=true;
+    if(i===correctIndex){
+      b.classList.add("correct");
+      b.innerHTML+=" ✓";
+    }
+  });
+
+  if(index===correctIndex){
+    score++;
+  }else{
+    btn.classList.add("wrong");
+    btn.innerHTML+=" ✗";
+  }
+
+  answered++;
+  if(answered===total){
+    document.getElementById("markah").innerText=
+      "Kuiz Tamat!\nMarkah anda: "+score+" / "+total;
+    document.getElementById("popup").style.display="flex";
+  }
+}
+function tutup(){
+  document.getElementById("popup").style.display="none";
+}
+</script>
+
+<footer class="footer">Disediakan oleh <span>@cikgu alyaizzati</span></footer>
+</body>
+</html>

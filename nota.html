@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Nota Ringkas - PinkStep Algo</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#FADADD,#FFE6EE);
+  margin:0;min-height:100vh;color:#5A3E36
+}
+nav{
+  display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px
+}
+nav button{
+  background:#F4A7B9;border:none;padding:12px 18px;border-radius:999px;
+  cursor:pointer;font-weight:500;box-shadow:0 6px 14px rgba(0,0,0,.08);
+  transition:.3s
+}
+nav button:hover{transform:translateY(-3px);background:#f08aa6}
+
+/* HERO */
+.hero{
+  max-width:900px;margin:20px auto 10px;padding:36px;
+  border-radius:30px;
+  background:linear-gradient(135deg,#fff1f5,#ffe3ea);
+  box-shadow:0 18px 40px rgba(0,0,0,.08);
+  text-align:center;
+}
+.title-wow{
+  font-size:54px;
+  font-weight:700;
+  background:linear-gradient(90deg,#f08aa6,#ffb6c1,#ffd1dc,#f08aa6);
+  background-size:300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:shine 3s linear infinite;
+  margin:0;
+}
+.subtitle-wow{font-size:18px;margin-top:12px;color:#7a4a5a}
+@keyframes shine{0%{background-position:0%}100%{background-position:300%}}
+
+/* CONTENT */
+.container{max-width:900px;margin:auto;padding:20px}
+.box{
+  background:rgba(255,245,247,.95);
+  padding:20px;border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+  margin-bottom:20px;
+}
+.note-img{
+  width:100%;border-radius:16px;
+  margin:12px 0;cursor:pointer;
+  box-shadow:0 6px 16px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.note-img:hover{transform:scale(1.02)}
+
+/* POPUP */
+.popup-bg{
+  position:fixed;inset:0;
+  background:rgba(0,0,0,.6);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+.popup-img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:16px;
+  box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+.close-btn{
+  position:absolute;
+  top:20px;right:20px;
+  background:#f08aa6;
+  color:white;border:none;
+  padding:10px 14px;
+  border-radius:999px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+  margin-top:40px;text-align:center;padding:18px 10px;
+  font-size:14px;color:#7a4a5a;
+  background:linear-gradient(135deg,#FFE6EE,#FADADD);
+  border-top-left-radius:24px;border-top-right-radius:24px;
+}
+.footer span{font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1 class="title-wow">PinkStep Algo</h1>
+  <p class="subtitle-wow">Nota Ringkas Algoritma Tingkatan 1</p>
+</header>
+
+<nav>
+  <a href="index.html"><button>Home</button></a>
+  <button>Nota Ringkas</button>
+  <a href="tutorial.html"><button>Tutorial</button></a>
+  <a href="kuiz.html"><button>Kuiz</button></a>
+  <a href="game.html"><button>Permainan</button></a>
+</nav>
+
+<div class="box">
+  <h2>Nota Algoritma</h2>
+
+  <p style="font-size:14px;line-height:1.6;color:#7a4a5a;">
+    Nota ini merangkumi Topik Algoritma Tingkatan 1 yang disusun secara ringkas,
+    jelas dan mudah difahami. Setiap gambar menunjukkan contoh, langkah dan
+    struktur algoritma untuk membantu murid belajar secara visual dan menyeronokkan.
+  </p>
+
+  <p style="font-size:13px;font-weight:500;color:#d65c7a;">
+    Klik pada mana-mana gambar untuk lihat versi besar.
+  </p>
+</div>
+
+
+  <!-- 7 gambar nota -->
+  <img src="nota1.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota2.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota3.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota4.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota5.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota6.png" class="note-img" onclick="openImg(this.src)">
+  <img src="nota7.png" class="note-img" onclick="openImg(this.src)">
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup-bg" onclick="closeImg()">
+  <button class="close-btn" onclick="closeImg()">Tutup</button>
+  <img id="popupImg" class="popup-img">
+</div>
+
+<script>
+function openImg(src){
+  document.getElementById("popupImg").src = src;
+  document.getElementById("popup").style.display = "flex";
+}
+function closeImg(){
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+<footer class="footer">Disediakan oleh <span>@cikgu alyaizzati</span></footer>
+</body>
+</html>
